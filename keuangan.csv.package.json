@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "algorithm": {
+    "encryption": "AES-256-GCM",
+    "hash": "SHA-256",
+    "signature": "Ed25519"
+  },
+  "original_name": "keuangan.csv",
+  "plaintext_sha256": "0006a7762ba121a93d1002cf6038f2b5dc7c2ccb6e22536c759fe5cbff010a1a",
+  "nonce": "iI7vDjG463tj/qca",
+  "ciphertext": "ZA4TSnLwLOsH9w69n6hWXFvlgvX+OVwA7dwWZqYM6O1a9hOPSswt/Z/d6tsEZkC6RmEDHbyO5+rZeGPfc+cgqHS2kuK7qyTb/JQxUuDbQioP",
+  "signature": "gkVhanfbiTpsppPTle8xZ4g81d9/DjypJcEhMzOeIEGUyZuK7p2Mw5imwDTP2Iwy0Pif+KK5katho4qtd0viDQ=="
+}

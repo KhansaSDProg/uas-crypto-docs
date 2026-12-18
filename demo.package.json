@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "algorithm": {
+    "encryption": "AES-256-GCM",
+    "hash": "SHA-256",
+    "signature": "Ed25519"
+  },
+  "original_name": "confidential.txt",
+  "plaintext_sha256": "c1055fb4da7a3a41639a3ed24803348aea45eb13e6137e39438052e9352a9a90",
+  "nonce": "PvFcZAynL5n0bZUd",
+  "ciphertext": "dB1X1ZkewOKcpcIaYRgCGDKfDKvtp3fjMHcYEQH2IYVLsQrJXn2wT7b/J37GVd4I4hPP2UFz7aobkxpNxIvHVI/koOsE/OrYINhFOw0715IiBHtMOnxa",
+  "signature": "OV6yNaXxuNliwIJjOO1iucTiMSwIZd/6HGsGGm8xhQcGwxagdJXcM/DC9rFv/dRGQF9yeSrxPpSEMOrLCYOWDQ=="
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "algorithm": {
+    "encryption": "AES-256-GCM",
+    "hash": "SHA-256",
+    "signature": "Ed25519"
+  },
+  "original_name": "ringkasan.json",
+  "plaintext_sha256": "3253cccc46181cb6f28097a04da0ccd4a1429a389cd2b6f32cc1492d7ca82b77",
+  "nonce": "QGxtXlRcS2UFPDBw",
+  "ciphertext": "nUYvcK+SU6qg9v1zcZJC0vhPaadkMFtm+oNPWyGZvdksYZn47UI/c4nh4xkzhZEfLVapRaALzpes/71ljIMyrQwtqUvQiqpmI8ZUL670xQk7XSG5Lnrr57Sn0k3VNmwq8ZmNXIs=",
+  "signature": "ZkamFudl7PE++8vrNaziARZSjmohhUtoobJe2QjVd558tpO+MZQ9OoDT0g4RGxaSeOra2TJXtrS8L/J/WZQFBA=="
+}
